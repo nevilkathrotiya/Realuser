@@ -1,0 +1,38 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.cards {
+    margin: 100px 50px 50px 50px;
+    display: flex;
+    gap: 5rem;
+    justify-content: center;
+}
+
+.crd1 {
+    width: 23rem;
+    border-radius: 20px 20px 100px 20px;
+    border: 1px solid rgb(208, 208, 208);
+
+
+
+    img {
+        width: 22.8rem;
+        height: 15rem;
+        border-radius: 18px 18px 100px 0px;
+    }
+}
+
+.details {
+    margin: 20px;
+    font-family: poppins;
+}
+
+.location {
+    font-family: poppins;
+    font-size: 12px;
+    color: rgb(132, 132, 132);
+    margin-bottom: 10px;
+}

@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    position: relative;
+    background-color: #007a56;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.sub_div{
+    text-align: center;
+    font-family: poppins;
+
+    h2{
+        color: #fff;
+        margin-bottom: 10px;
+    }
+
+    p{
+        color: #fff;
+        margin-bottom: 10px;
+    }
+
+    button{
+        font-family: poppins;
+        padding: 5px 20px;
+        color: #007a56;
+        font-weight: 500;
+        border-radius: 10px;
+        border: 2px solid rgb(166, 166, 166);
+    }
+}
+
+
+.copymsg{
+    position: absolute;
+    bottom: 0;
+    padding: 25px;
+    font-family: poppins;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 100%;
+    background-color: #101829;
+    color: #a5a5a5;
+ }
